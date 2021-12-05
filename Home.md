@@ -1,1 +1,3 @@
-Welcome to the TestRepository wiki!
+# Welcome to the TestRepository Blog!!
+
+## ※日本語訳:TestRepository のブログへようこそ！
